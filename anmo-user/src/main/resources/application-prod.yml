@@ -1,0 +1,11 @@
+# 生产环境：必须通过环境变量注入数据库凭据与 JWT 密钥，关闭接口文档
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+logging:
+  level:
+    root: info
+    com.anmo: info

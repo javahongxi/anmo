@@ -1,0 +1,13 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: anmo-massagist
+
+# 一期技师端仅骨架，不接数据库；二期接入入驻/接单/收益时再引入
+# MyBatis-Plus + Flyway（与用户端共库 anmo，技师/订单表届时复用）
+
+logging:
+  level:
+    com.anmo: debug

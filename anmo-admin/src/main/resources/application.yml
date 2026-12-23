@@ -1,0 +1,13 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: anmo-admin
+
+# 一期管理端仅骨架，不接数据库；二期接入技师审核/订单运营时再引入
+# MyBatis-Plus + Flyway（复用 anmo 库或独立 admin 库届时再定）
+
+logging:
+  level:
+    com.anmo: debug

@@ -1,0 +1,5 @@
+# 开发环境：本地 MySQL，账号密码可用环境变量覆盖（见 application.yml）
+logging:
+  level:
+    com.anmo: debug
+    org.flywaydb: info
